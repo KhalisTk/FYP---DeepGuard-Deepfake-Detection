@@ -11,7 +11,6 @@ included.
 | Face | 16 face crops (MTCNN, 224 px) | ResNet-18 + Bi-LSTM + attention |
 | Motion | person crops (Faster R-CNN) → 15 optical-flow images (Farneback) | ResNet-18 + Bi-LSTM + attention |
 | Appearance | person crops → frozen CLIP ViT-B/16 embeddings + frame differences + trajectory step size and curvature | Bi-LSTM + attention + MLP |
-| Fusion | the three branch scores | logistic regression (with face / without face) |
  
 The decision thresholds are chosen on validation videos at WhatsApp quality only: FAKE above one threshold,
 REAL below another, UNSURE in between. Test results are never used to tune anything.
